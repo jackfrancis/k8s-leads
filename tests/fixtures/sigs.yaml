@@ -1,0 +1,51 @@
+sigs:
+  - dir: sig-network
+    name: Network
+    leadership:
+      chairs:
+        - github: bowei
+          name: Bowei Du
+          company: Google
+        - github: thockin
+          name: Tim Hockin
+          company: Google
+        - github: mikezappa87
+          name: Michael Zappa
+          company: Microsoft
+      tech_leads:
+        - github: aojea
+          name: Antonio Ojea
+          company: Red Hat
+
+  - dir: sig-azure
+    name: Azure
+    leadership:
+      chairs:
+        - github: someone
+          name: Some One
+          company: Microsoft
+
+  - dir: sig-mystery
+    name: Mystery
+    leadership:
+      chairs:
+        - github: anon
+          name: Anonymous
+          # company intentionally missing
+
+  - dir: sig-no-chairs
+    name: No Chairs
+    leadership:
+      tech_leads:
+        - github: ghost
+          name: Ghost Lead
+          company: Acme
+
+workinggroups:
+  - dir: wg-something
+    name: Should Be Ignored
+    leadership:
+      chairs:
+        - github: nope
+          name: Should Not Count
+          company: Microsoft
